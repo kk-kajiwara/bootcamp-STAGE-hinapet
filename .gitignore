@@ -1,0 +1,115 @@
+# =========================
+# OS / IDE
+# =========================
+.DS_Store
+.vscode/
+.idea/
+
+# =========================
+# Logs
+# =========================
+*.log
+**/*.log
+
+# =========================
+# Node / Frontend (Next.js)
+# =========================
+node_modules/
+.next/
+dist/
+out/
+
+# Frontend app specific
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/dist/
+frontend/coverage/
+frontend/playwright-report/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# =========================
+# Python / Backend
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+
+backend/__pycache__/
+backend/.env
+backend/.env.production
+backend/.coverage
+backend/htmlcov/
+
+# =========================
+# Docker / DB (local volumes etc.)
+# =========================
+*.pid
+*.sock
+postgres_data/
+
+# =========================
+# Secrets / Environment files
+# （※ .env.example だけはコミットOK）
+# =========================
+**/.env
+**/.env.*
+!**/.env.example
+
+# Firebase admin key（超重要）
+**/firebase-admin-key.json
+backend/app/firebase-admin-key.json
+
+# 任意の secrets ディレクトリ
+backend/secrets/
+backend/secrets/*.json
+
+# =========================
+# Supabase
+# =========================
+supabase/.temp/
+
+# =========================
+# Test / Coverage / Playwright / Vitest
+# =========================
+coverage/
+test-results/
+playwright-report/
+playwright/.cache/
+playwright/.screenshots/
+playwright/.videos/
+.vitest/
+coverage-final.json
+
+# Python coverage (anywhere)
+htmlcov/
+**/htmlcov/
+
+# =========================
+# Geocoding cache & app-specific
+# =========================
+backend/data/processed/geocode_cache.json
+backend/data/processed/errors.log
+
+# =========================
+# Temp files
+# =========================
+*.tmp
+**/.temp/
+# Firebase secrets (never commit)
+backend/secrets/
+**/firebase-admin-key.json
+# =========================
+# Test / Coverage config files
+# =========================
+.coveragerc
+backend/.coveragerc
+
+
+
